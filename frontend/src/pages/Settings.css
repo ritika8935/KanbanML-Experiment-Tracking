@@ -1,0 +1,43 @@
+.settings-page { height: 100%; overflow-y: auto; padding: 24px; max-width: 900px; }
+.settings-section {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 12px; padding: 24px; margin-bottom: 20px;
+}
+.settings-heading { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.settings-desc { font-size: 13px; color: var(--text2); line-height: 1.6; margin-bottom: 16px; }
+.settings-desc code { background: var(--bg3); padding: 2px 6px; border-radius: 4px; font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+
+.wip-grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.wip-row { display: flex; align-items: center; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.wip-col-name { width: 180px; font-weight: 600; font-size: 13px; }
+.wip-input-wrap input { width: 70px !important; }
+.wip-current { font-size: 12px; color: var(--text2); }
+.save-btn {
+  background: var(--accent); color: #fff; border: none;
+  padding: 9px 22px; border-radius: 7px; font-size: 13px; font-weight: 600;
+}
+.save-btn:disabled { opacity: 0.5; }
+.code-block {
+  background: var(--bg3); border: 1px solid var(--border);
+  border-radius: 8px; padding: 12px 16px; font-family: var(--font-mono);
+  font-size: 13px; color: var(--green); margin-bottom: 12px;
+}
+.mlflow-open-btn {
+  display: inline-block; text-decoration: none;
+  background: var(--accent2); color: #fff;
+  padding: 8px 18px; border-radius: 7px; font-size: 13px; font-weight: 600;
+}
+.layer-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.layer-card {
+  background: var(--bg3); border: 1px solid var(--border);
+  border-top: 3px solid var(--layer-color);
+  border-radius: 10px; padding: 16px;
+}
+.layer-badge {
+  font-family: var(--font-mono); font-size: 10px; font-weight: 700;
+  color: var(--layer-color); text-transform: uppercase; letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.layer-title { font-weight: 700; font-size: 14px; margin-bottom: 10px; }
+.layer-points { padding-left: 16px; }
+.layer-points li { font-size: 12px; color: var(--text2); margin-bottom: 5px; line-height: 1.5; }

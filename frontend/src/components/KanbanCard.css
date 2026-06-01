@@ -1,0 +1,25 @@
+.kanban-card {
+  background: var(--bg3); border: 1px solid var(--border);
+  border-radius: 8px; margin-bottom: 8px;
+  cursor: grab; transition: all 0.15s;
+  display: flex; overflow: hidden;
+  position: relative;
+}
+.kanban-card:hover { border-color: #3a4155; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+.kanban-card.dragging { opacity: 0.85; box-shadow: 0 8px 24px rgba(0,0,0,0.5); transform: rotate(1.5deg); }
+.card-stripe { width: 3px; flex-shrink: 0; }
+.card-inner { flex: 1; padding: 10px 12px; }
+.card-title { font-weight: 600; font-size: 13px; color: var(--text); margin-bottom: 4px; line-height: 1.4; }
+.card-hypo  { font-size: 11px; color: var(--text2); line-height: 1.5; margin-bottom: 6px; }
+.card-meta  { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.meta-chip  { font-size: 10px; padding: 2px 7px; border-radius: 4px; }
+.chip-blue   { background: rgba(79,142,247,0.15); color: var(--accent); }
+.chip-purple { background: rgba(124,92,252,0.15); color: var(--accent2); }
+.card-metrics { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+.metric-pill { font-family: var(--font-mono); font-size: 10px; background: rgba(62,207,142,0.1); color: var(--green); padding: 2px 6px; border-radius: 4px; }
+.card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+.card-tags   { display: flex; gap: 4px; flex-wrap: wrap; }
+.tag { font-size: 10px; background: var(--bg2); color: var(--text2); padding: 1px 6px; border-radius: 3px; border: 1px solid var(--border); }
+.card-icons  { display: flex; align-items: center; gap: 4px; }
+.mlflow-dot  { font-size: 12px; }
+.outcome-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; padding: 2px 6px; border-radius: 3px; color: #000; }
